@@ -10,9 +10,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@shit_lo_noda">
 <meta name="twitter:title" content="@shit_lo_noda">
-<meta name="twitter:description" content="עקבו אחרינו ב־X">
+<meta name="twitter:description" content="שיט שלא נודע למי">
 <!-- החליפו בכתובת מלאה של תמונה (1200×630) מהריפו שלכם, למשל https://USERNAME.github.io/REPO/cover.png -->
-<!-- <meta name="twitter:image" content="https://USERNAME.github.io/REPO/cover.png"> -->
+<meta name="twitter:image" content="https://yodeybina.github.io/shit_lo_noda/elephant.jpg">
+<meta property="og:image" content="https://yodeybina.github.io/shit_lo_noda/elephant.jpg">
 <meta property="og:title" content="@shit_lo_noda">
 <meta property="og:description" content="עקבו אחרינו ב־X">
 <meta property="og:type" content="website">
@@ -28,7 +29,10 @@
   html,body{height:100%}
   body{
     min-height:100vh; min-height:100dvh; display:flex; flex-direction:column;
-    background:radial-gradient(ellipse at 50% 35%, var(--ink2), var(--ink) 70%);
+    background:
+      linear-gradient(rgba(20,28,64,.72), rgba(20,28,64,.88)),
+      url("elephant.jpg") center / cover no-repeat fixed,
+      var(--ink);
     color:var(--paper);
     font:1.125rem/1.6 "Assistant", "Arial Hebrew", Arial, sans-serif;
     padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
@@ -55,6 +59,13 @@
   .share{border:2px solid var(--line); color:var(--paper)}
   .share:hover{border-color:var(--muted); background:rgba(255,255,255,.05)}
   svg{width:1.1em;height:1.1em;fill:currentColor}
+  .joke{
+    margin-top:3rem; padding:.9rem 1.25rem; border-right:4px solid var(--sun);
+    background:rgba(27,37,80,.75); border-radius:.5rem; text-align:right;
+    font-size:clamp(1rem, 2.2vw, 1.2rem); max-width:36rem;
+  }
+  .joke small{display:block; color:var(--muted); font-size:.85em; margin-top:.2rem}
+  @media (max-width:900px){ body{background-attachment:scroll} }
   footer{padding:1.5rem; text-align:center; font-size:.95rem}
   footer a{color:var(--muted)}
   @media (max-width:560px){
@@ -78,6 +89,7 @@
       לשתף את העמוד
     </a>
   </div>
+  <p class="joke">הפיל שחשב על ״מה ההבדל בין פיל לפסנתר״</p>
 </main>
 <footer>
   <a href="https://x.com/shit_lo_noda">x.com/shit_lo_noda</a>
