@@ -22,35 +22,46 @@
 <link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Assistant:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#1b2550; --paper:#f7f4ec; --sun:#ffd23f; --muted:#c9cde0; --line:#33407a;
+    --ink:#1b2550; --ink2:#232f63; --paper:#f7f4ec; --sun:#ffd23f; --muted:#c9cde0; --line:#3a4785;
   }
   *{box-sizing:border-box;margin:0}
+  html,body{height:100%}
   body{
-    min-height:100vh; display:flex; flex-direction:column;
-    background:var(--ink); color:var(--paper);
+    min-height:100vh; min-height:100dvh; display:flex; flex-direction:column;
+    background:radial-gradient(ellipse at 50% 35%, var(--ink2), var(--ink) 70%);
+    color:var(--paper);
     font:1.125rem/1.6 "Assistant", "Arial Hebrew", Arial, sans-serif;
+    padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
   }
-  main{flex:1; display:grid; place-content:center; padding:3rem 1.5rem; max-width:52rem; margin:0 auto; width:100%}
+  main{
+    flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; width:100%; max-width:60rem; margin:0 auto; padding:3rem 1.5rem;
+  }
   .handle{
     font-family:"Secular One", "Arial Hebrew", sans-serif;
-    font-size:clamp(2.6rem, 11vw, 6.5rem); line-height:1;
-    direction:ltr; text-align:right; word-break:break-word;
-    color:var(--sun);
+    font-size:clamp(2.2rem, 9vw, 6rem); line-height:1.05;
+    direction:ltr; color:var(--sun); overflow-wrap:anywhere;
   }
-  .tag{margin-top:1.25rem; font-size:1.35rem; color:var(--muted); max-width:34ch}
-  .actions{display:flex; flex-wrap:wrap; gap:.85rem; margin-top:2.5rem}
+  .tag{margin-top:1.25rem; font-size:clamp(1.1rem, 2.6vw, 1.45rem); color:var(--muted); max-width:32ch}
+  .actions{display:flex; flex-wrap:wrap; justify-content:center; gap:1rem; margin-top:2.5rem}
   a.btn{
-    display:inline-flex; align-items:center; gap:.6rem;
-    padding:.85rem 1.4rem; border-radius:999px; text-decoration:none;
-    font-weight:600; font-size:1.05rem; transition:transform .15s;
+    display:inline-flex; align-items:center; justify-content:center; gap:.6rem;
+    min-width:12rem; padding:1rem 1.75rem; border-radius:999px; text-decoration:none;
+    font-weight:600; font-size:1.1rem; transition:transform .15s, background .15s;
   }
   a.btn:hover{transform:translateY(-2px)}
   a.btn:focus-visible{outline:3px solid var(--sun); outline-offset:3px}
   .follow{background:var(--sun); color:var(--ink)}
   .share{border:2px solid var(--line); color:var(--paper)}
-  .share:hover{border-color:var(--muted)}
+  .share:hover{border-color:var(--muted); background:rgba(255,255,255,.05)}
   svg{width:1.1em;height:1.1em;fill:currentColor}
-  footer{padding:1.5rem; text-align:center; color:var(--muted); font-size:.9rem}
+  footer{padding:1.5rem; text-align:center; font-size:.95rem}
+  footer a{color:var(--muted)}
+  @media (max-width:560px){
+    main{padding:2rem 1.25rem; justify-content:center}
+    .actions{flex-direction:column; width:100%; max-width:22rem}
+    a.btn{width:100%; padding:1.05rem}
+  }
   @media (prefers-reduced-motion:reduce){a.btn{transition:none}}
 </style>
 </head>
@@ -69,7 +80,7 @@
   </div>
 </main>
 <footer>
-  <a href="https://x.com/shit_lo_noda" style="color:inherit">x.com/shit_lo_noda</a>
+  <a href="https://x.com/shit_lo_noda">x.com/shit_lo_noda</a>
 </footer>
 <script>
   // מוסיף את כתובת העמוד עצמו לציוץ השיתוף
