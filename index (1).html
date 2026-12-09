@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@shit_lo_noda</title>
+<meta name="description" content="העמוד הרשמי של @shit_lo_noda ב־X">
+
+<!-- כרטיס תצוגה מקדימה כשמשתפים את הקישור ב־X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@shit_lo_noda">
+<meta name="twitter:title" content="@shit_lo_noda">
+<meta name="twitter:description" content="עקבו אחרינו ב־X">
+<!-- החליפו בכתובת מלאה של תמונה (1200×630) מהריפו שלכם, למשל https://USERNAME.github.io/REPO/cover.png -->
+<!-- <meta name="twitter:image" content="https://USERNAME.github.io/REPO/cover.png"> -->
+<meta property="og:title" content="@shit_lo_noda">
+<meta property="og:description" content="עקבו אחרינו ב־X">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Assistant:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1b2550; --paper:#f7f4ec; --sun:#ffd23f; --muted:#c9cde0; --line:#33407a;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{
+    min-height:100vh; display:flex; flex-direction:column;
+    background:var(--ink); color:var(--paper);
+    font:1.125rem/1.6 "Assistant", "Arial Hebrew", Arial, sans-serif;
+  }
+  main{flex:1; display:grid; place-content:center; padding:3rem 1.5rem; max-width:52rem; margin:0 auto; width:100%}
+  .handle{
+    font-family:"Secular One", "Arial Hebrew", sans-serif;
+    font-size:clamp(2.6rem, 11vw, 6.5rem); line-height:1;
+    direction:ltr; text-align:right; word-break:break-word;
+    color:var(--sun);
+  }
+  .tag{margin-top:1.25rem; font-size:1.35rem; color:var(--muted); max-width:34ch}
+  .actions{display:flex; flex-wrap:wrap; gap:.85rem; margin-top:2.5rem}
+  a.btn{
+    display:inline-flex; align-items:center; gap:.6rem;
+    padding:.85rem 1.4rem; border-radius:999px; text-decoration:none;
+    font-weight:600; font-size:1.05rem; transition:transform .15s;
+  }
+  a.btn:hover{transform:translateY(-2px)}
+  a.btn:focus-visible{outline:3px solid var(--sun); outline-offset:3px}
+  .follow{background:var(--sun); color:var(--ink)}
+  .share{border:2px solid var(--line); color:var(--paper)}
+  .share:hover{border-color:var(--muted)}
+  svg{width:1.1em;height:1.1em;fill:currentColor}
+  footer{padding:1.5rem; text-align:center; color:var(--muted); font-size:.9rem}
+  @media (prefers-reduced-motion:reduce){a.btn{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1 class="handle">@shit_lo_noda</h1>
+  <p class="tag">כל מה שעוד לא נודע — מתפרסם קודם ב־X.</p>
+  <div class="actions">
+    <a class="btn follow" href="https://x.com/intent/follow?screen_name=shit_lo_noda" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      לעקוב ב־X
+    </a>
+    <a class="btn share" id="share" href="https://x.com/intent/tweet?text=%D7%9B%D7%93%D7%90%D7%99%20%D7%9C%D7%A2%D7%A7%D7%95%D7%91%20%D7%90%D7%97%D7%A8%D7%99%20%40shit_lo_noda" target="_blank" rel="noopener">
+      לשתף את העמוד
+    </a>
+  </div>
+</main>
+<footer>
+  <a href="https://x.com/shit_lo_noda" style="color:inherit">x.com/shit_lo_noda</a>
+</footer>
+<script>
+  // מוסיף את כתובת העמוד עצמו לציוץ השיתוף
+  const s = document.getElementById('share');
+  s.href += '&url=' + encodeURIComponent(location.href);
+</script>
+</body>
+</html>
